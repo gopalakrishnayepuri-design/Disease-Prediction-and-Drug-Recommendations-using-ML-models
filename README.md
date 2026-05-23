@@ -1,0 +1,2 @@
+# Disease-Prediction-and-Drug-Recommendations-using-ML-models
+Disease Prediction and Drug Recommendation System is a Machine Learning-based web application that predicts possible diseases based on user-selected symptoms and recommends suitable medicines or treatments. The system uses ML algorithms to analyze symptom patterns and provide fast, accurate health predictions through an interactive web interface.
